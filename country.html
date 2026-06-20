@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Eye-care clinics by country — EyeCareHub</title>
+<meta name="description" content="Browse 26,008 eye-care clinics across 13 countries. Find ophthalmologists, optometrists and hospitals near you." />
+<meta property="og:title" content="Eye-care clinics by country — EyeCareHub" />
+<meta property="og:description" content="Browse 26,008 eye-care clinics across 13 countries. Find ophthalmologists, optometrists and hospitals near you." />
+<meta property="og:type" content="website" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      fontFamily: {
+        serif: ['Fraunces','serif'],
+        sans: ['Inter','sans-serif'],
+      },
+      colors: {
+        ink: '#0a2424',
+        teal: {
+          50:'#f0f7f6',100:'#dceae8',200:'#b9d5d1',300:'#8db8b3',
+          400:'#5e9893',500:'#3f7d78',600:'#2e6360',700:'#264f4d',
+          800:'#1b3938',900:'#0a2424',
+        },
+        coral: {
+          50:'#fff3f0',100:'#ffe1d8',200:'#ffbfae',300:'#ff9678',
+          400:'#f47155',500:'#e8624a',600:'#cf4a32',700:'#a93923',
+          800:'#7d291a',900:'#511811',
+        },
+        cream: '#faf7f2',
+        sand: '#f1ece2',
+      },
+      boxShadow: {
+        soft: '0 1px 2px rgba(10,36,36,0.04), 0 8px 24px -8px rgba(10,36,36,0.08)',
+      },
+    }
+  }
+}
+</script>
+<style>
+  body{font-family:'Inter',sans-serif;background:#faf7f2;color:#0a2424}
+  .font-serif{font-family:'Fraunces',serif;letter-spacing:-0.01em}
+  .hairline{border-color:rgba(10,36,36,0.10)}
+  .ad-slot{background:repeating-linear-gradient(45deg,#f1ece2,#f1ece2 8px,#ece5d6 8px,#ece5d6 16px);border:1px dashed rgba(10,36,36,0.18)}
+</style>
+</head>
+<body class="antialiased">
+
+<!-- Announcement bar -->
+<div class="bg-ink text-cream text-xs">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 py-2 flex items-center justify-between gap-4">
+    <span class="truncate">Listing 26,008 verified eye-care clinics across 13 countries.</span>
+    <a href="claim.html" class="hidden sm:inline-flex items-center gap-1 text-coral-300 hover:text-coral-200">Claim your clinic →</a>
+  </div>
+</div>
+<!-- Header -->
+<header class="sticky top-0 z-40 bg-cream/90 backdrop-blur border-b hairline">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 grid grid-cols-[minmax(0,1fr)_auto] sm:flex sm:items-center sm:justify-between gap-4">
+    <a href="index.html" class="flex items-center gap-2 min-w-0">
+      <span class="grid place-items-center w-9 h-9 rounded-full bg-ink shrink-0">
+        <svg viewBox="0 0 24 24" class="w-5 h-5 text-coral-400" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3" fill="currentColor"/></svg>
+      </span>
+      <span class="font-serif text-xl font-semibold tracking-tight truncate">EyeCareHub</span>
+    </a>
+    <nav class="hidden md:flex items-center gap-7 text-sm">
+      <a href="country.html" class="hover:text-coral-600">Browse</a>
+      <a href="specialty.html" class="hover:text-coral-600">Specialties</a>
+      <a href="blog.html" class="hover:text-coral-600">Insights</a>
+      <a href="about.html" class="hover:text-coral-600">About</a>
+      <a href="contact.html" class="hover:text-coral-600">Contact</a>
+    </nav>
+    <div class="flex items-center gap-2">
+      <a href="claim.html" class="hidden sm:inline-flex items-center px-3.5 py-2 rounded-full text-sm font-medium bg-ink text-cream hover:bg-teal-800">For Clinics</a>
+      <button class="md:hidden p-2 -mr-2" aria-label="Menu">
+        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<section class="max-w-7xl mx-auto px-4 sm:px-6 pt-12 pb-8">
+  <nav class="text-xs flex flex-wrap items-center gap-2 text-teal-700"><a href="index.html" class="hover:text-coral-600">Home</a><span class="text-teal-600/50">/</span><span class="text-ink/60">Browse by country</span></nav>
+  <h1 class="mt-6 font-serif text-5xl sm:text-6xl tracking-tight max-w-3xl">Eye-care clinics in 13 countries.</h1>
+  <p class="mt-5 text-ink/70 max-w-2xl">26,008 verified listings — pick a country to drill down to state, city and individual clinic.</p>
+  <div class="mt-8 max-w-2xl">
+<form class="grid grid-cols-1 sm:grid-cols-[1fr_1fr_auto] gap-2 p-2 bg-white rounded-2xl shadow-soft border hairline">
+  <div class="flex items-center gap-2 px-3 py-2.5">
+    <svg class="w-4 h-4 text-teal-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input class="w-full text-sm bg-transparent focus:outline-none placeholder-teal-700/50" placeholder="LASIK, cataract, ophthalmologist…"/>
+  </div>
+  <div class="flex items-center gap-2 px-3 py-2.5 sm:border-l hairline">
+    <svg class="w-4 h-4 text-teal-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-7.58 8-13a8 8 0 1 0-16 0c0 5.42 8 13 8 13Z"/><circle cx="12" cy="9" r="2.5"/></svg>
+    <input class="w-full text-sm bg-transparent focus:outline-none placeholder-teal-700/50" placeholder="City or postcode"/>
+  </div>
+  <button class="px-5 py-2.5 rounded-xl bg-coral-500 text-white text-sm font-medium hover:bg-coral-600">Find clinics</button>
+</form>
+</div>
+</section>
+
+<section class="max-w-7xl mx-auto px-4 sm:px-6">
+  <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+    
+    <a href="state.html" class="group relative aspect-[16/10] rounded-2xl overflow-hidden bg-ink">
+      <img src="https://images.unsplash.com/photo-1564507592333-c60657eea523?w=900&q=80" alt="India" class="absolute inset-0 w-full h-full object-cover opacity-80 group-hover:scale-105 transition duration-700" loading="lazy"/>
+      <div class="absolute inset-0 bg-gradient-to-tr from-ink via-ink/30 to-transparent"></div>
+      <div class="absolute inset-0 p-5 flex flex-col justify-between text-cream">
+        <div class="text-xs uppercase tracking-widest text-cream/70">98.07% of database</div>
+        <div>
+          <div class="font-serif text-2xl">India</div>
+          <div class="text-sm text-cream/80 mt-1">25,505 clinics</div>
+        </div>
+      </div>
+    </a>
+    <a href="state.html" class="group relative aspect-[16/10] rounded-2xl overflow-hidden bg-ink">
+      <img src="https://images.unsplash.com/photo-1525625293386-3f8f99389edd?w=900&q=80" alt="Singapore" class="absolute inset-0 w-full h-full object-cover opacity-80 group-hover:scale-105 transition duration-700" loading="lazy"/>
+      <div class="absolute inset-0 bg-gradient-to-tr from-ink via-ink/30 to-transparent"></div>
+      <div class="absolute inset-0 p-5 flex flex-col justify-between text-cream">
+        <div class="text-xs uppercase tracking-widest text-cream/70">0.50% of database</div>
+        <div>
+          <div class="font-serif text-2xl">Singapore</div>
+          <div class="text-sm text-cream/80 mt-1">130 clinics</div>
+        </div>
+      </div>
+    </a>
+    <a href="state.html" class="group relative aspect-[16/10] rounded-2xl overflow-hidden bg-ink">
+      <img src="https://images.unsplash.com/photo-1583422409516-2895a77efded?w=900&q=80" alt="Bangladesh" class="absolute inset-0 w-full h-full object-cover opacity-80 group-hover:scale-105 transition duration-700" loading="lazy"/>
+      <div class="absolute inset-0 bg-gradient-to-tr from-ink via-ink/30 to-transparent"></div>
+      <div class="absolute inset-0 p-5 flex flex-col justify-between text-cream">
+        <div class="text-xs uppercase tracking-widest text-cream/70">0.46% of database</div>
+        <div>
+          <div class="font-serif text-2xl">Bangladesh</div>
+          <div class="text-sm text-cream/80 mt-1">120 clinics</div>
+        </div>
+      </div>
+    </a>
+    <a href="state.html" class="group relative aspect-[16/10] rounded-2xl overflow-hidden bg-ink">
+      <img src="https://images.unsplash.com/photo-1518684079-3c830dcef090?w=900&q=80" alt="United Arab Emirates" class="absolute inset-0 w-full h-full object-cover opacity-80 group-hover:scale-105 transition duration-700" loading="lazy"/>
+      <div class="absolute inset-0 bg-gradient-to-tr from-ink via-ink/30 to-transparent"></div>
+      <div class="absolute inset-0 p-5 flex flex-col justify-between text-cream">
+        <div class="text-xs uppercase tracking-widest text-cream/70">0.43% of database</div>
+        <div>
+          <div class="font-serif text-2xl">United Arab Emirates</div>
+          <div class="text-sm text-cream/80 mt-1">112 clinics</div>
+        </div>
+      </div>
+    </a>
+    <a href="state.html" class="group relative aspect-[16/10] rounded-2xl overflow-hidden bg-ink">
+      <img src="https://images.unsplash.com/photo-1605640840605-14ac1855827b?w=900&q=80" alt="Nepal" class="absolute inset-0 w-full h-full object-cover opacity-80 group-hover:scale-105 transition duration-700" loading="lazy"/>
+      <div class="absolute inset-0 bg-gradient-to-tr from-ink via-ink/30 to-transparent"></div>
+      <div class="absolute inset-0 p-5 flex flex-col justify-between text-cream">
+        <div class="text-xs uppercase tracking-widest text-cream/70">0.20% of database</div>
+        <div>
+          <div class="font-serif text-2xl">Nepal</div>
+          <div class="text-sm text-cream/80 mt-1">52 clinics</div>
+        </div>
+      </div>
+    </a>
+    <a href="state.html" class="group relative aspect-[16/10] rounded-2xl overflow-hidden bg-ink">
+      <img src="https://images.unsplash.com/photo-1531572753322-ad063cecc140?w=900&q=80" alt="Italy" class="absolute inset-0 w-full h-full object-cover opacity-80 group-hover:scale-105 transition duration-700" loading="lazy"/>
+      <div class="absolute inset-0 bg-gradient-to-tr from-ink via-ink/30 to-transparent"></div>
+      <div class="absolute inset-0 p-5 flex flex-col justify-between text-cream">
+        <div class="text-xs uppercase tracking-widest text-cream/70">0.14% of database</div>
+        <div>
+          <div class="font-serif text-2xl">Italy</div>
+          <div class="text-sm text-cream/80 mt-1">36 clinics</div>
+        </div>
+      </div>
+    </a>
+    <a href="state.html" class="group relative aspect-[16/10] rounded-2xl overflow-hidden bg-ink">
+      <img src="https://images.unsplash.com/photo-1555899434-94d1368aa7af?w=900&q=80" alt="Indonesia" class="absolute inset-0 w-full h-full object-cover opacity-80 group-hover:scale-105 transition duration-700" loading="lazy"/>
+      <div class="absolute inset-0 bg-gradient-to-tr from-ink via-ink/30 to-transparent"></div>
+      <div class="absolute inset-0 p-5 flex flex-col justify-between text-cream">
+        <div class="text-xs uppercase tracking-widest text-cream/70">0.11% of database</div>
+        <div>
+          <div class="font-serif text-2xl">Indonesia</div>
+          <div class="text-sm text-cream/80 mt-1">28 clinics</div>
+        </div>
+      </div>
+    </a>
+    <a href="state.html" class="group relative aspect-[16/10] rounded-2xl overflow-hidden bg-ink">
+      <img src="https://images.unsplash.com/photo-1485871981521-5b1fd3805eee?w=900&q=80" alt="United States" class="absolute inset-0 w-full h-full object-cover opacity-80 group-hover:scale-105 transition duration-700" loading="lazy"/>
+      <div class="absolute inset-0 bg-gradient-to-tr from-ink via-ink/30 to-transparent"></div>
+      <div class="absolute inset-0 p-5 flex flex-col justify-between text-cream">
+        <div class="text-xs uppercase tracking-widest text-cream/70">0.05% of database</div>
+        <div>
+          <div class="font-serif text-2xl">United States</div>
+          <div class="text-sm text-cream/80 mt-1">13 clinics</div>
+        </div>
+      </div>
+    </a>
+    <a href="state.html" class="group relative aspect-[16/10] rounded-2xl overflow-hidden bg-ink">
+      <img src="https://images.unsplash.com/photo-1567606532193-99b8d6f10a8c?w=900&q=80" alt="Pakistan" class="absolute inset-0 w-full h-full object-cover opacity-80 group-hover:scale-105 transition duration-700" loading="lazy"/>
+      <div class="absolute inset-0 bg-gradient-to-tr from-ink via-ink/30 to-transparent"></div>
+      <div class="absolute inset-0 p-5 flex flex-col justify-between text-cream">
+        <div class="text-xs uppercase tracking-widest text-cream/70">0.03% of database</div>
+        <div>
+          <div class="font-serif text-2xl">Pakistan</div>
+          <div class="text-sm text-cream/80 mt-1">7 clinics</div>
+        </div>
+      </div>
+    </a>
+    <a href="state.html" class="group relative aspect-[16/10] rounded-2xl overflow-hidden bg-ink">
+      <img src="https://images.unsplash.com/photo-1518105779142-d975f22f1b0a?w=900&q=80" alt="Mexico" class="absolute inset-0 w-full h-full object-cover opacity-80 group-hover:scale-105 transition duration-700" loading="lazy"/>
+      <div class="absolute inset-0 bg-gradient-to-tr from-ink via-ink/30 to-transparent"></div>
+      <div class="absolute inset-0 p-5 flex flex-col justify-between text-cream">
+        <div class="text-xs uppercase tracking-widest text-cream/70">0.01% of database</div>
+        <div>
+          <div class="font-serif text-2xl">Mexico</div>
+          <div class="text-sm text-cream/80 mt-1">2 clinics</div>
+        </div>
+      </div>
+    </a>
+    <a href="state.html" class="group relative aspect-[16/10] rounded-2xl overflow-hidden bg-ink">
+      <img src="https://images.unsplash.com/photo-1620109470385-04ed1ec1f9d5?w=900&q=80" alt="Lebanon" class="absolute inset-0 w-full h-full object-cover opacity-80 group-hover:scale-105 transition duration-700" loading="lazy"/>
+      <div class="absolute inset-0 bg-gradient-to-tr from-ink via-ink/30 to-transparent"></div>
+      <div class="absolute inset-0 p-5 flex flex-col justify-between text-cream">
+        <div class="text-xs uppercase tracking-widest text-cream/70"><0.01% of database</div>
+        <div>
+          <div class="font-serif text-2xl">Lebanon</div>
+          <div class="text-sm text-cream/80 mt-1">1 clinics</div>
+        </div>
+      </div>
+    </a>
+    <a href="state.html" class="group relative aspect-[16/10] rounded-2xl overflow-hidden bg-ink">
+      <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=900&q=80" alt="France" class="absolute inset-0 w-full h-full object-cover opacity-80 group-hover:scale-105 transition duration-700" loading="lazy"/>
+      <div class="absolute inset-0 bg-gradient-to-tr from-ink via-ink/30 to-transparent"></div>
+      <div class="absolute inset-0 p-5 flex flex-col justify-between text-cream">
+        <div class="text-xs uppercase tracking-widest text-cream/70"><0.01% of database</div>
+        <div>
+          <div class="font-serif text-2xl">France</div>
+          <div class="text-sm text-cream/80 mt-1">1 clinics</div>
+        </div>
+      </div>
+    </a>
+    <a href="state.html" class="group relative aspect-[16/10] rounded-2xl overflow-hidden bg-ink">
+      <img src="https://images.unsplash.com/photo-1473625247510-8ceb1760943f?w=900&q=80" alt="Guinea-Bissau" class="absolute inset-0 w-full h-full object-cover opacity-80 group-hover:scale-105 transition duration-700" loading="lazy"/>
+      <div class="absolute inset-0 bg-gradient-to-tr from-ink via-ink/30 to-transparent"></div>
+      <div class="absolute inset-0 p-5 flex flex-col justify-between text-cream">
+        <div class="text-xs uppercase tracking-widest text-cream/70"><0.01% of database</div>
+        <div>
+          <div class="font-serif text-2xl">Guinea-Bissau</div>
+          <div class="text-sm text-cream/80 mt-1">1 clinics</div>
+        </div>
+      </div>
+    </a>
+  </div>
+</section>
+
+
+<div class="max-w-7xl mx-auto px-4 sm:px-6 mt-16 ad-slot rounded-lg h-24 sm:h-28 flex items-center justify-center text-[11px] uppercase tracking-widest text-teal-700">Ad · 728×90 leaderboard</div>
+
+
+<section class="max-w-7xl mx-auto px-4 sm:px-6 pt-8">
+  <h2 class="font-serif text-3xl">Why country pages matter</h2>
+  <div class="mt-6 grid md:grid-cols-3 gap-6 text-sm text-ink/70">
+    <p>Regulations, training pathways and procedure pricing differ widely between countries. We surface country-specific context — average LASIK cost, insurance acceptance, language of consultation — alongside each listing.</p>
+    <p>India alone hosts 98% of our database — reflecting its dense ophthalmology infrastructure. Smaller markets like UAE and Singapore over-index on premium surgical care, with rich English-speaking specialist networks.</p>
+    <p>If your country isn't yet well covered, you can <a href="claim.html" class="text-coral-600 underline">help us by claiming or adding a clinic</a> — submissions are moderated within 48 hours.</p>
+  </div>
+</section>
+
+<!-- Sticky mobile ad (AdSense anchor placeholder) -->
+<div class="fixed bottom-0 inset-x-0 z-30 md:hidden">
+  <div class="ad-slot h-14 flex items-center justify-center text-[11px] uppercase tracking-widest text-teal-700">Ad · 320×50 anchor</div>
+</div>
+
+<footer class="mt-24 bg-ink text-cream">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 pt-16 pb-10">
+    <div class="grid md:grid-cols-12 gap-10">
+      <div class="md:col-span-4">
+        <div class="flex items-center gap-2">
+          <span class="grid place-items-center w-9 h-9 rounded-full bg-cream/10">
+            <svg viewBox="0 0 24 24" class="w-5 h-5 text-coral-400" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3" fill="currentColor"/></svg>
+          </span>
+          <span class="font-serif text-xl">EyeCareHub</span>
+        </div>
+        <p class="mt-4 text-sm text-cream/70 max-w-sm">The largest independent directory of ophthalmologists, optometrists and eye-care clinics — verified, rated, mapped.</p>
+      </div>
+      <div class="md:col-span-2">
+        <h4 class="text-xs uppercase tracking-widest text-cream/50 mb-4">Explore</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="country.html" class="hover:text-coral-300">Countries</a></li>
+          <li><a href="state.html" class="hover:text-coral-300">States</a></li>
+          <li><a href="city.html" class="hover:text-coral-300">Cities</a></li>
+          <li><a href="specialty.html" class="hover:text-coral-300">Specialties</a></li>
+        </ul>
+      </div>
+      <div class="md:col-span-2">
+        <h4 class="text-xs uppercase tracking-widest text-cream/50 mb-4">Company</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="about.html" class="hover:text-coral-300">About</a></li>
+          <li><a href="blog.html" class="hover:text-coral-300">Blog</a></li>
+          <li><a href="contact.html" class="hover:text-coral-300">Contact</a></li>
+          <li><a href="claim.html" class="hover:text-coral-300">For Clinics</a></li>
+        </ul>
+      </div>
+      <div class="md:col-span-4">
+        <h4 class="text-xs uppercase tracking-widest text-cream/50 mb-4">Get monthly eye-care insights</h4>
+        <form class="flex gap-2">
+          <input type="email" placeholder="you@example.com" class="flex-1 px-3 py-2 rounded-md bg-cream/10 border border-cream/15 placeholder-cream/40 text-sm focus:outline-none focus:border-coral-400"/>
+          <button class="px-4 py-2 rounded-md bg-coral-500 hover:bg-coral-600 text-sm font-medium">Subscribe</button>
+        </form>
+        <p class="mt-3 text-xs text-cream/40">No spam. Unsubscribe any time.</p>
+      </div>
+    </div>
+    <div class="mt-12 pt-6 border-t border-cream/10 flex flex-col sm:flex-row gap-3 items-center justify-between text-xs text-cream/50">
+      <span>© 2026 EyeCareHub Directory. All listings independently aggregated.</span>
+      <div class="flex gap-5"><a href="#" class="hover:text-cream">Privacy</a><a href="#" class="hover:text-cream">Terms</a><a href="#" class="hover:text-cream">Sitemap</a></div>
+    </div>
+  </div>
+</footer>
+
+</body></html>
